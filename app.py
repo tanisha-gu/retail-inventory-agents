@@ -9,7 +9,7 @@ from agents.supplier_agent import SupplierAgent
 
 app = Flask(__name__, static_folder="frontend", static_url_path="")
 CORS(app)
-
+# start my router from here 
 @app.route("/")
 def serve_index():
     return send_from_directory(app.static_folder, "index.html")
